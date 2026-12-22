@@ -1,94 +1,19 @@
-# python-slot-machine
+# Python slot machine
 
-it is a 3*3 casino slot machine where you:
-1. deposit the money
-2. spin the casino bar where you bet on 3 lines
-3. if the line you betted got all three letters same then you will be winning the as per the letter value
-4. you can play until you have 1 dollar as balance
+A terminal slot-machine simulation for people learning Python loops, input and random choices. All balances and payouts are pretend. Nothing is bought, deposited or paid out.
 
-example code output lines:
+## Run it
 
-What would you like to deposit? $4000
+Use Python 3.10 or later. There are no third-party dependencies.
 
-Current balance is $4000
+```sh
+python3 main.py
+```
 
-Press enter to play (q to quit).
+When prompted, enter `10` for the starting balance. Press Enter to play, enter `1` for the number of lines, then `1` for the wager. The game prints a 3 × 3 grid and any matched lines. Type `q` at the next play prompt to quit and see the final balance.
 
-Enter the number of lines to bet on (1-3)? 3
+`main.py` is the whole game. The payout tests use fixed boards, so they do not depend on the random number generator.
 
-What would you like to bet on each line? $3
+## Contribute
 
-You are betting $3 on 3 lines. Total bet is equal to: $9
-
-A | D | D
-
-D | B | C
-
-D | D | A
-
-You won $0.
-
-You won on lines:
-
-Current balance is $3991
-
-Press enter to play (q to quit).
-
-Enter the number of lines to bet on (1-3)? 3
-
-What would you like to bet on each line? $3
-
-You are betting $3 on 3 lines. Total bet is equal to: $9
-
-B | D | A
-
-D | D | C
-
-D | C | D
-
-You won $0.
-
-You won on lines:
-
-Current balance is $3982
-
-Press enter to play (q to quit). 
-
-Enter the number of lines to bet on (1-3)? 3
-
-What would you like to bet on each line? $3
-
-You are betting $3 on 3 lines. Total bet is equal to: $9
-
-C | C | A
-
-D | C | D
-
-D | B | C
-
-You won $0.
-
-You won on lines:
-
-Current balance is $3973
-
-Press enter to play (q to quit).
-
-Enter the number of lines to bet on (1-3)? 3
-
-What would you like to bet on each line? $3
-
-You are betting $3 on 3 lines. Total bet is equal to: $9
-
-B | B | C
-
-D | D | D
-
-C | B | B
-
-You won $6.
-
-You won on lines: 2
-
-Current balance is $3970
-Press enter to play (q to quit).
+Run `python3 -m unittest discover -s tests -v`. See [CONTRIBUTING.md](CONTRIBUTING.md) for the review steps and [CHANGELOG.md](CHANGELOG.md) for unreleased changes. The project retains its [MIT license](LICENSE).
